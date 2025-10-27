@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Seguimiento de Prospectos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Gestión de Prospectos</h1>
+</header>
+
+<main>
+
+    <section id="listado-view" class="view active">
+        <h2>🔍 Listado de Prospectos</h2>
+        <button id="btn-ir-captura" class="btn btn-primary">➕ Nuevo Prospecto</button>
+        <table id="prospectos-table">
+            <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Primer Apellido</th>
+                <th>Segundo Apellido</th>
+                <th>Estatus</th>
+                <th>Acción</th>
+            </tr>
+            </thead>
+            <tbody id="prospectos-tbody">
+            </tbody>
+        </table>
+    </section>
+
+    <section id="captura-view" class="view">
+        <h2>📝 Captura de Prospecto</h2>
+        <form id="form-captura">
+            <div class="form-group">
+                <label for="nombre">* Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div class="form-group">
+                <label for="primerApellido">* Primer Apellido:</label>
+                <input type="text" id="primerApellido" name="primerApellido" required>
+            </div>
+            <div class="form-group">
+                <label for="segundoApellido">Segundo Apellido:</label>
+                <input type="text" id="segundoApellido" name="segundoApellido">
+            </div>
+            <div class="form-group">
+                <label for="telefono">* Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" required>
+            </div>
+
+            <h3>* Documentos</h3>
+            <div id="documentos-container">
+                <div class="documento-row">
+                    <input type="text" placeholder="Nombre del documento" class="input-doc-nombre" required>
+                    <input type="file" class="input-doc-file" required>
+                </div>
+            </div>
+            <button type="button" id="btn-add-documento" class="btn btn-secondary">Añadir Otro Documento (+)</button>
+
+            <hr>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Enviar Prospecto</button>
+                <button type="button" id="btn-salir-captura" class="btn btn-danger">Salir</button>
+            </div>
+        </form>
+    </section>
+
+    <section id="evaluacion-view" class="view">
+        <h2>📋 Evaluación del Prospecto</h2>
+
+        <div id="evaluacion-info">
+            <p><strong>Nombre:</strong> <span id="eval-nombre"></span></p>
+            <p><strong>Apellidos:</strong> <span id="eval-apellidos"></span></p>
+            <p><strong>Teléfono:</strong> <span id="eval-telefono"></span></p>
+            <p><strong>Estatus:</strong> <span id="eval-estatus" class="estatus"></span></p>
+
+            <h3>Documentos:</h3>
+            <ul id="eval-lista-documentos">
+            </ul>
+
+            <div id="eval-observaciones-container" class="hidden">
+                <h3>Observaciones del Rechazo:</h3>
+                <p id="eval-observaciones-texto"></p>
+            </div>
+        </div>
+
+        <div id="evaluacion-panel-acciones" class="hidden">
+            <h3>Acción de Evaluación</h3>
+            <div class="form-group">
+                <label for="eval-input-observaciones">Observaciones de Rechazo:</label>
+                <textarea id="eval-input-observaciones" rows="4"></textarea>
+            </div>
+            <div class="form-actions">
+                <button id="btn-autorizar" class="btn btn-success">Autorizar</button>
+                <button id="btn-rechazar" class="btn btn-danger">Rechazar</button>
+            </div>
+        </div>
+
+        <button id="btn-regresar-listado" class="btn btn-secondary">Regresar al Listado</button>
+    </section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

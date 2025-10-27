@@ -1,0 +1,188 @@
+/* Estilos Generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #004a99;
+    color: white;
+    padding: 1rem 2rem;
+    text-align: center;
+}
+
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Oculta todas las vistas por defecto */
+.view {
+    display: none;
+}
+
+/* Muestra solo la vista activa */
+.view.active {
+    display: block;
+}
+
+/* Estilos de Formularios */
+.form-group {
+    margin-bottom: 1rem;
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    align-items: center;
+}
+
+.form-group label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="tel"],
+textarea {
+    width: 95%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Contenedor de documentos */
+.documento-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.documento-row input[type="text"] {
+    flex: 1; /* Ocupa el espacio disponible */
+}
+
+/* Botones */
+.btn {
+    padding: 0.75rem 1.25rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-right: 10px;
+}
+
+.btn-primary {
+    background-color: #0056b3;
+    color: white;
+}
+.btn-primary:hover {
+    background-color: #004a99;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn-success {
+    background-color: #28a745;
+    color: white;
+}
+
+.form-actions {
+    margin-top: 1.5rem;
+    border-top: 1px solid #eee;
+    padding-top: 1.5rem;
+}
+
+/* Tabla de Listado */
+#prospectos-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.5rem;
+}
+
+#prospectos-table th,
+#prospectos-table td {
+    border: 1px solid #ddd;
+    padding: 0.75rem;
+    text-align: left;
+}
+
+#prospectos-table th {
+    background-color: #f2f2f2;
+}
+
+#prospectos-table tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* Estilos para los Estatus [cite: 12] */
+.estatus {
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    color: white;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.estatus-ENVIADO {
+    background-color: #007bff; /* Azul */
+}
+
+.estatus-AUTORIZADO {
+    background-color: #28a745; /* Verde */
+}
+
+.estatus-RECHAZADO {
+    background-color: #dc3545; /* Rojo */
+}
+
+/* Vista de Evaluación */
+#evaluacion-info p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+#eval-lista-documentos li a {
+    color: #0056b3;
+    text-decoration: none;
+}
+#eval-lista-documentos li a:hover {
+    text-decoration: underline;
+}
+
+#eval-observaciones-container {
+    background-color: #fff3cd; /* Amarillo pálido */
+    border: 1px solid #ffeeba;
+    padding: 1rem;
+    border-radius: 4px;
+    margin-top: 1rem;
+}
+
+#evaluacion-panel-acciones {
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+    border-radius: 8px;
+}
+
+/* Clase de utilidad */
+.hidden {
+    display: none !important;
+}
